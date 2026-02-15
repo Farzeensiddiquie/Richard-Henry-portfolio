@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
-# You can add a sitemap entry if you generate one during deployment:
-# Sitemap: https://your-domain.example/sitemap.xml
+Host: richardhanrickportfolio.vercel.app
+Sitemap: https://richardhanrickportfolio.vercel.app/sitemap.xml
+
+# If you don't have a sitemap, remove the Sitemap line or keep it commented.
